@@ -8,14 +8,14 @@ A loss run is an insurer's list of a client's past claims. When software reads o
 
 ```mermaid
 flowchart TB
-  A["<b>7 made-up loss runs, 74 claims</b><br/>PDF and Excel, 14 errors planted"] --> B["<b>Read every claim into one format</b><br/>keep the page or cell of each value"]
-  B --> C{"<b>Is anything wrong?</b><br/>sums, totals, repeats, dates, status"}
-  C -- "yes: 22 claims" --> P["<b>A person decides</b><br/>sees the reason and the source"]
-  C -- no --> D{"<b>Does anything confirm<br/>the amounts?</b>"}
-  D -- "no: 8 claims" --> P
-  D -- "yes: 44 claims" --> E["<b>Pass</b>"]
-  P --> F["<b>Planted errors</b><br/>8 found and named<br/>3 held, exact cause not named"]
-  E --> G["<b>3 errors got through</b><br/>wrong description, believable wrong date,<br/>two claims with each other's amounts"]
+  A["<b>74 claims from 7 made-up loss runs</b><br/>14 errors planted, every value keeps its source"]
+  A --> B["<b>Is anything wrong? Does anything confirm the amounts?</b><br/>row sums, totals, claim count, repeats, dates, status, columns"]
+  B --> R["<b>22: something is wrong</b><br/>a person sees the reason"]
+  B --> N["<b>8: nothing confirms them</b><br/>a person decides"]
+  B --> P["<b>44: confirmed</b><br/>pass"]
+  R --> R2["<b>10 errors caught</b><br/>8 named exactly,<br/>2 held with their document"]
+  N --> N2["<b>1 error held</b><br/>its amounts looked fine"]
+  P --> P2["<b>3 errors got through</b><br/>wrong description, believable date,<br/>two claims' amounts swapped"]
 ```
 
 - **Review screen:** `docs/index.html` (open it after cloning)
