@@ -1,0 +1,159 @@
+{
+  "documents": 7,
+  "claims": 74,
+  "outcomes": {
+    "pass": 44,
+    "review": 22,
+    "unconfirmed": 8
+  },
+  "planted": [
+    {
+      "doc": "A",
+      "claim": "A229815",
+      "kind": "Row does not add up",
+      "what": "Incurred is 900 too high",
+      "result": "named"
+    },
+    {
+      "doc": "A",
+      "claim": "A548363",
+      "kind": "Impossible date",
+      "what": "Loss date is after the report was valued",
+      "result": "named"
+    },
+    {
+      "doc": "A",
+      "claim": "A175954",
+      "kind": "Wrong description",
+      "what": "Cause of loss belongs to a different claim",
+      "result": "missed"
+    },
+    {
+      "doc": "B",
+      "claim": "B235623",
+      "kind": "Impossible date",
+      "what": "Reported before it happened",
+      "result": "named"
+    },
+    {
+      "doc": "B",
+      "claim": "B747592",
+      "kind": "Plausible wrong date",
+      "what": "Loss date is wrong but still possible",
+      "result": "missed"
+    },
+    {
+      "doc": "C",
+      "claim": "C774373",
+      "kind": "Unreadable value",
+      "what": "A digit was read as the letter O",
+      "result": "named"
+    },
+    {
+      "doc": "C",
+      "claim": "C520884",
+      "kind": "Outside the policy period",
+      "what": "Loss date is before the policy began",
+      "result": "named"
+    },
+    {
+      "doc": "D",
+      "claim": "D648936",
+      "kind": "Duplicate claim",
+      "what": "The same claim is listed twice",
+      "result": "named"
+    },
+    {
+      "doc": "D",
+      "claim": "D580416",
+      "kind": "Status conflicts with amount",
+      "what": "Closed claim still has a reserve",
+      "result": "named"
+    },
+    {
+      "doc": "D",
+      "claim": "D246014",
+      "kind": "Amounts on the wrong claim",
+      "what": "Two claims have each other's amounts",
+      "result": "missed"
+    },
+    {
+      "doc": "E",
+      "claim": "E916838",
+      "kind": "Missing claim",
+      "what": "A claim in the total is not in the rows",
+      "result": "held"
+    },
+    {
+      "doc": "E",
+      "claim": "E483729",
+      "kind": "Misread amount, reserve worked out",
+      "what": "Paid is 3,000 too high; totals are printed",
+      "result": "held"
+    },
+    {
+      "doc": "F",
+      "claim": "F383663",
+      "kind": "Misread amount, reserve worked out",
+      "what": "Paid is 300 too low; no totals are printed",
+      "result": "held"
+    },
+    {
+      "doc": "G",
+      "claim": null,
+      "kind": "Unknown column",
+      "what": "An 'Expense Paid' column the column map does not know",
+      "result": "named"
+    }
+  ],
+  "clean_claims": 74,
+  "clean_outcomes": {
+    "pass": 60,
+    "review": 6,
+    "unconfirmed": 8
+  },
+  "amount_misreads": [
+    {
+      "reserve_printed": true,
+      "totals_printed": true,
+      "claims": 15,
+      "tried": 1296,
+      "named": 1296,
+      "total_only": 0,
+      "unnoticed": 0
+    },
+    {
+      "reserve_printed": true,
+      "totals_printed": false,
+      "claims": 15,
+      "tried": 1296,
+      "named": 1296,
+      "total_only": 0,
+      "unnoticed": 0
+    },
+    {
+      "reserve_printed": false,
+      "totals_printed": true,
+      "claims": 15,
+      "tried": 1296,
+      "named": 364,
+      "total_only": 932,
+      "unnoticed": 0
+    },
+    {
+      "reserve_printed": false,
+      "totals_printed": false,
+      "claims": 15,
+      "tried": 1296,
+      "named": 364,
+      "total_only": 0,
+      "unnoticed": 932
+    }
+  ],
+  "date_misreads": {
+    "claims": 20,
+    "tried": 2880,
+    "noticed": 2377,
+    "unnoticed": 503
+  }
+}
