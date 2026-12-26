@@ -7,6 +7,7 @@ A loss run is an insurer's list of a client's past claims. When software reads o
 **Main result:** a printed reserve column catches every one-digit misread of a paid or incurred amount. If that column is missing and the reserve is worked out as incurred minus paid, the row always adds up, so it proves nothing. With no printed totals either, **72% of misreads went unnoticed** (932 of 1,296). The checker never passes those claims.
 
 ```mermaid
+%%{init: {"flowchart": {"wrappingWidth": 420}}}%%
 flowchart TB
   A["<b>74 claims from 7 made-up loss runs</b><br/>14 errors planted, every value keeps its source"]
   A --> B["<b>Is anything wrong? Does anything confirm the amounts?</b><br/>row sums, totals, claim count, repeats, dates, status, columns"]
