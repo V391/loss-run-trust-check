@@ -18,7 +18,7 @@ flowchart TB
   P --> P2["<b>3 errors got through</b><br/>wrong description, believable date,<br/>two claims' amounts swapped"]
 ```
 
-- **Review screen:** `docs/index.html` (open it after cloning)
+- **Review screen:** [open it in your browser](https://v391.github.io/loss-run-trust-check/)
 - **One-page product spec:** [SPEC.md](SPEC.md)
 - **All results:** [results.json](results.json)
 
